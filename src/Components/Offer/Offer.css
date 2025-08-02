@@ -1,0 +1,58 @@
+.offer {
+    /* width: 65%; */
+    height: 60vh;
+    display: flex;
+    margin: auto;
+    /* margin-top: 150px; */
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg, #47fdae, #e1ffea22 80%);
+}
+
+.offer-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+}
+
+.offer-left h1 {
+    color: #171717;
+    font-size: 70px;
+}
+
+.offer-left p {
+    color: #171717;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.offer-left button {
+    width: 200px;
+    height: 40px;
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.offer-right {
+    flex: 1;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: flex-end;
+    /* padding-top: 30px; */
+}
+
+.offer-right img {
+    height: 400px;
+    width: 500px;
+}
